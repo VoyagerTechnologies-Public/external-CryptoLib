@@ -20,7 +20,7 @@ all:
 	$(MAKE) wolf
 
 export BUILDDIR ?= $(CURDIR)/build
-export BUILD_IMAGE ?= ghcr.io/voyagertechnologies-public/shire-base:0.0.0
+export BUILD_IMAGE ?= ghcr.io/voyagertechnologies-public/shire-base:0.0.1
 export RUNTIME_CRYPTOLIB_IMAGE_NAME ?= shire-cryptolib-$(MISSION)
 export SPACECRAFT ?= 0.0.0
 export MISSION ?= default
